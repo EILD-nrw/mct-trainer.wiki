@@ -53,6 +53,9 @@ Es gibt zwei Aufgabentypen die aktuell unterstützt werden: `multiple-choice` un
 
 Beispiel:
 
+```
+type: 'multiple-choice'
+```
 
 
 ### `answers`
